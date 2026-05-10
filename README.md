@@ -15,10 +15,10 @@ First, format the annotations in the form of
 {
     "question_id": "0",
     "question": "What did the person do before ...",
-    "choices": "A. He was playing video games\n B. He was eating food ...", // All the choices, leave blank if it's a short answer question
-    "video_path": "/path/to/video/file.mp4", // Path to the video file
-    "answer": "A", // The correct answer of the question
-    "q_type": "temporal" // Type of question, Temporal, causal .etc
+    "choices": "A. He was playing video games\n B. He was eating food ...", 
+    "video_path": "/path/to/video/file.mp4", 
+    "answer": "A", 
+    "q_type": "temporal"
 }
 ```
 
